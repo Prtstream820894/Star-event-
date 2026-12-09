@@ -1,17 +1,41 @@
 #EXTM3U
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/liverpool_vs__fulham_premier_league_highlights.jpg",Liverpool vs. Fulham-Premier League Highlights
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/q_90_w_1920_sources_r1_cms_prod_7430_567430_h__live_1st_test__day_1__south_africa_vs__india_women__039_s_test_cricket.jpg",Live-1st Test, Day 1: South Africa vs. India-Women&#039;s Test Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
+#KODIPROP:inputstream.adaptive.license_key=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1796817668~acl=%2f*~id=c7768cf2c367802c0e489712b28b4ce5~data=hdntl~hmac=59bf6671d759902ceb2310eed1cd7ba8d552fe57e7cc393fb294d09b423daf81","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
+#EXTHTTP:{"Cookie":"hdntl=exp=1796860866~acl=%2f*~id=45ffae396bfa847dd174aab3f4d83210~data=hdntl~hmac=66da12f473d7fb670b5a2f3de126b8093c5e1b45d94791a9dc2bb248e07b4175","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
 
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_australia_vs__new_zealand_test_cricket.jpg",Live-Australia vs. New Zealand-Test Cricket
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_indian_street_premier_league_t10_cricket_indian_street_premier.jpg",Live-Indian Street Premier League T10 Cricket-Indian Street Premier
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c57bd6cb156c47c1bf86a6c4171d0000:e75d26242c9944aeb91e055d0f29ee4b
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1796860866~acl=%2f*~id=45ffae396bfa847dd174aab3f4d83210~data=hdntl~hmac=66da12f473d7fb670b5a2f3de126b8093c5e1b45d94791a9dc2bb248e07b4175","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd
+
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_bwf_world_tour_badminton_bwf_world_tour_badminton.jpg",Live-BWF World Tour Badminton-BWF World Tour Badminton
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
+
+#EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_indian_softball_cricket_league_indian_softball_cricket_league.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Indian Softball Cricket League-Indian Softball Cricket League
+https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1796832788~acl=/*~id=80953598974020307456339386481968~hmac=6153362cfca8dd2f75813bbe42d0c5af6c89b7b7e843dd8ef48abce2a0d254d0
+
+#EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_calicut_heroes_vs__kolkata_thunderbolts_prime_volleyball_league.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Calicut Heroes vs. Kolkata Thunderbolts-Prime Volleyball League
+https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1796832788~acl=/*~id=80953598974020307456339386481968~hmac=6153362cfca8dd2f75813bbe42d0c5af6c89b7b7e843dd8ef48abce2a0d254d0
+
+#EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_mohun_bagan_super_giant_vs__bengaluru_fc_indian_super_league.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Mohun Bagan Super Giant vs. Bengaluru FC-Indian Super League
+https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1796832788~acl=/*~id=80953598974020307456339386481968~hmac=6153362cfca8dd2f75813bbe42d0c5af6c89b7b7e843dd8ef48abce2a0d254d0
+
+#EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_arsenal_u19_vs__real_madrid_u19_uefa_youth_league_soccer.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Arsenal U19 vs. Real Madrid U19-UEFA Youth League Soccer
+https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1796832788~acl=/*~id=80953598974020307456339386481968~hmac=6153362cfca8dd2f75813bbe42d0c5af6c89b7b7e843dd8ef48abce2a0d254d0
+
+#EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_calicut_heroes_vs__kolkata_thunderbolts_prime_volleyball_league.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Calicut Heroes vs. Kolkata Thunderbolts-Prime Volleyball League
+https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1796832788~acl=/*~id=80953598974020307456339386481968~hmac=6153362cfca8dd2f75813bbe42d0c5af6c89b7b7e843dd8ef48abce2a0d254d0
 
