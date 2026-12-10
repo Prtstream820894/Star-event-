@@ -1,14 +1,1 @@
 #EXTM3U
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_1st_test__day_2__australia_vs__new_zealand_test_cricket.jpg",Live-1st Test, Day 2: Australia vs. New Zealand-Test Cricket
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-
-#EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/liverpool_vs__porto_uefa_champions_league_soccer.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Liverpool vs. Porto-UEFA Champions League Soccer
-https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
-
-#EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_1st_t20__new_zealand_vs__bangladesh_women__039_s_t20_cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-1st T20: New Zealand vs. Bangladesh-Women&#039;s T20 Cricket
-https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
-
