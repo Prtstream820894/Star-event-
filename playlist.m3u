@@ -1,25 +1,8 @@
 #EXTM3U
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/q_90_w_1920_sources_r1_cms_prod_7430_567430_h__live_1st_test__day_3__south_africa_vs__india_women__039_s_test_cricket.jpg",Live-1st Test, Day 3: South Africa vs. India-Women&#039;s Test Cricket
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_1st_test__day_4__australia_vs__new_zealand_test_cricket.jpg",Live-1st Test, Day 4: Australia vs. New Zealand-Test Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797033663~acl=%2f*~id=0f480d2d70231765c48a80488d49bbd5~data=hdntl~hmac=799d58c631ddf37e62e4538cbb13f6df7d28f2a2dc2aded634ee482dfe8cca1e","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
-
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_fantasy_premier_league_fantasy_premier_league.jpg",Live-Fantasy Premier League-Fantasy Premier League
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797033663~acl=%2f*~id=0f480d2d70231765c48a80488d49bbd5~data=hdntl~hmac=799d58c631ddf37e62e4538cbb13f6df7d28f2a2dc2aded634ee482dfe8cca1e","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
-
-#EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_indian_softball_cricket_league_indian_softball_cricket_league.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Indian Softball Cricket League-Indian Softball Cricket League
-https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797013283~acl=/*~id=18992880261841653992425283184923~hmac=716835b46b47222d1a3af7e2059e54cba1b78313aec8ef3fd8b96c19fbbd6dc1
-
-#EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_india_u19_vs__indonesia_u19_2026_acc_women__039_s_u19_asia_cup.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-India U19 vs. Indonesia U19-2026 ACC Women&#039;s U19 Asia Cup
-https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797013283~acl=/*~id=18992880261841653992425283184923~hmac=716835b46b47222d1a3af7e2059e54cba1b78313aec8ef3fd8b96c19fbbd6dc1
+https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 
