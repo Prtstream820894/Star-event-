@@ -1,42 +1,36 @@
 #EXTM3U
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_ahmedabad_lions_vs__bengaluru_strikers_indian_street_premier.jpg",Live-Ahmedabad Lions vs. Bengaluru Strikers-Indian Street Premier
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c57bd6cb156c47c1bf86a6c4171d0000:e75d26242c9944aeb91e055d0f29ee4b
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797595265~acl=%2f*~id=bc43e3f0b20c725d08878d7e02926eec~data=hdntl~hmac=c54f749fb7bd763d0c767211f34533b5a9e10a95f2241d744f32f1b71a7ea287","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd
-
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_germany_vs__netherlands_fih_pro_league.jpg",Live-Germany vs. Netherlands-FIH Pro League
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797595265~acl=%2f*~id=bc43e3f0b20c725d08878d7e02926eec~data=hdntl~hmac=c54f749fb7bd763d0c767211f34533b5a9e10a95f2241d744f32f1b71a7ea287","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
-
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_1st_test__day_1__south_africa_vs__england_test_cricket.jpg",Live-1st Test, Day 1: South Africa vs. England-Test Cricket
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_spain_vs__belgium_fih_pro_league.jpg",Live-Spain vs. Belgium-FIH Pro League
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_germany_vs__netherlands_fih_pro_league.jpg",Live-Germany vs. Netherlands-FIH Pro League
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_spain_vs__belgium_women__039_s_fih_pro_league.jpg",Live-Spain vs. Belgium-Women&#039;s FIH Pro League
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5014:6784567890abcfebcd23aa27e4ac2813
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
 
-#EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_super_16__teams_tba_indian_softball_cricket_league.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Super 16: Teams TBA-Indian Softball Cricket League
+#EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_kauno_zalgiris_vs__sc_freiburg_uefa_conference_league_soccer.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Kauno Zalgiris vs. SC Freiburg-UEFA Conference League Soccer
 https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
 
-#EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_bengaluru_fc_vs__east_bengal_fc_indian_super_league_soccer.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Bengaluru FC vs. East Bengal FC-Indian Super League Soccer
+#EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_ajax_vs__getafe_cf_uefa_conference_league_soccer.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Ajax vs. Getafe CF-UEFA Conference League Soccer
+https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+
+#EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_atalanta_vs__mjllby_uefa_conference_league_soccer.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Atalanta vs. Mjllby-UEFA Conference League Soccer
 https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
 
-#EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_2026_all_star_tennis_ball_cricket_league_2026_all_star_tennis.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-2026 All Star Tennis Ball Cricket League-2026 All Star Tennis
+#EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_panathinaikos_vs__brighton__amp__hove_albion_uefa_conference_league.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Panathinaikos vs. Brighton &amp; Hove Albion-UEFA Conference League
 https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+
+#EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_as_monaco_vs__lincoln_red_imps_fc_uefa_conference_league_soccer.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-AS Monaco vs. Lincoln Red Imps FC-UEFA Conference League Soccer
+https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+
+#EXTINF:-1 tvg-name="Sony Sports 4 Telugu" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_as_monaco_vs__lincoln_red_imps_fc_uefa_conference_league_soccer.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-AS Monaco vs. Lincoln Red Imps FC-UEFA Conference League Soccer
+https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
+
+#EXTINF:-1 tvg-name="Sony Sports 4 Kannada" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_as_monaco_vs__lincoln_red_imps_fc_uefa_conference_league_soccer.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-AS Monaco vs. Lincoln Red Imps FC-UEFA Conference League Soccer
+https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=1797556939~acl=/*~id=15538693560423196411327485392125~hmac=4e55dcd704e818d88b2be75462dd3ae733ab65d901b7a2aa431aadaff3a97e41
 
