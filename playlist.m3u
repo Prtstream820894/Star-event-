@@ -1,30 +1,19 @@
 #EXTM3U
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_chennai_singams_vs__srinagar_ke_veer_indian_street_premier.jpg",Live-Chennai Singams vs. Srinagar Ke Veer-Indian Street Premier
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c57bd6cb156c47c1bf86a6c4171d0000:e75d26242c9944aeb91e055d0f29ee4b
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797811262~acl=%2f*~id=56d04cb17c9eca9b6c69cd84a8c16a45~data=hdntl~hmac=dd812c56ecb5311aa29ba91b27567328cd6f3f5d1b112b9cef1cd94e35ef8339","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd
-
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_brighton__amp__hove_albion_vs__ipswich_town_premier_league_soccer.jpg",Live-Brighton &amp; Hove Albion vs. Ipswich Town-Premier League Soccer
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_the_weekend_wrap_the_weekend_wrap.jpg",Live-The Weekend Wrap-The Weekend Wrap
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797811262~acl=%2f*~id=56d04cb17c9eca9b6c69cd84a8c16a45~data=hdntl~hmac=dd812c56ecb5311aa29ba91b27567328cd6f3f5d1b112b9cef1cd94e35ef8339","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+#EXTHTTP:{"Cookie":"hdntl=exp=1797854464~acl=%2f*~id=80cd0176ed1029447702c870bd383a0d~data=hdntl~hmac=fd6b5abc51eae7b23cbd35d19971439e1078dd913d20fa7c6ca60153b5ea3eb9","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
 
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_sunderland_vs__crystal_palace_premier_league_soccer.jpg",Live-Sunderland vs. Crystal Palace-Premier League Soccer
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_spain_vs__netherlands_fih_pro_league.jpg",Live-Spain vs. Netherlands-FIH Pro League
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9bced3f4d794419e99012ad6c1090000:c4c7f22fc71445c28ea15cb3fdb1b3be
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
-#EXTHTTP:{"Cookie":"hdntl=exp=1797811262~acl=%2f*~id=56d04cb17c9eca9b6c69cd84a8c16a45~data=hdntl~hmac=dd812c56ecb5311aa29ba91b27567328cd6f3f5d1b112b9cef1cd94e35ef8339","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
-https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a0257d1/index.mpd
+https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_germany_vs__belgium_fih_pro_league.jpg",Live-Germany vs. Belgium-FIH Pro League
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -33,26 +22,12 @@ https://livetv.hotstar.com/mp2/gec-india-1540068726/07582d46912e46cbb5f802923a02
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
 
-#EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_maharashtra_super_strikers_vs__south_zone_indian_softball.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Maharashtra Super Strikers vs. South Zone-Indian Softball
-https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1797809577~acl=/*~id=45722654191020733954086686009165~hmac=3515688ceb14b85630d49ca56ef9c3ad8ef2c78669e2f55f4d1df06ad80882b4
-
-#EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_odisha_fc_vs__kerala_blasters_indian_super_league_soccer.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Odisha FC vs. Kerala Blasters-Indian Super League Soccer
-https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1797809577~acl=/*~id=45722654191020733954086686009165~hmac=3515688ceb14b85630d49ca56ef9c3ad8ef2c78669e2f55f4d1df06ad80882b4
-
-#EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_2026_all_star_tennis_ball_cricket_league_2026_all_star_tennis.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-2026 All Star Tennis Ball Cricket League-2026 All Star Tennis
-https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1797809577~acl=/*~id=45722654191020733954086686009165~hmac=3515688ceb14b85630d49ca56ef9c3ad8ef2c78669e2f55f4d1df06ad80882b4
-
-#EXTINF:-1 tvg-id="9624884" tvg-name="Unite8 Sports 2 HD" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_sc_freiburg_vs__vfb_stuttgart_bundesliga_soccer.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-SC Freiburg vs. VfB Stuttgart-Bundesliga Soccer
+#EXTINF:-1 tvg-id="9624884" tvg-name="Unite8 Sports 2 HD" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_bundesliga_soccer_bundesliga_soccer.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Bundesliga Soccer-Bundesliga Soccer
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=3f125262b7194c7f86cf10b335da267e:f8b51d1b68f2f1de0c1d9b592caf9902
 https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_2_HD/dash/Unite8_Sports_2_HD.mpd
 
-#EXTINF:-1 tvg-id="9624886" tvg-name="Unite8 Sports 1 HD" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_final__teams_tba_international_league_t20_cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Final: Teams TBA-International League T20 Cricket
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=38774c25e6e2419ba3a277ea50d51534:7ddadd3e0c61d294139f2b35add0baa7
-https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
-
-#EXTINF:-1 tvg-id="9624884" tvg-name="Unite8 Sports 2 HD" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_sc_freiburg_vs__vfb_stuttgart_bundesliga_soccer.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-SC Freiburg vs. VfB Stuttgart-Bundesliga Soccer
+#EXTINF:-1 tvg-id="9624884" tvg-name="Unite8 Sports 2 HD" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_bundesliga_soccer_bundesliga_soccer.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Bundesliga Soccer-Bundesliga Soccer
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=3f125262b7194c7f86cf10b335da267e:f8b51d1b68f2f1de0c1d9b592caf9902
 https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_2_HD/dash/Unite8_Sports_2_HD.mpd
