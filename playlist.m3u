@@ -1,4 +1,18 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_3rd_odi__new_zealand_vs__bangladesh_women__039_s_one_day.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-3rd ODI: New Zealand vs. Bangladesh-Women&#039;s One-Day
-https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1798026133~acl=/*~id=08885552411716503871796521342209~hmac=bbf5430ec3f05f5d4b2c6c6f6fc84f7cfb48b597d5e70cf546e2e98199088e13
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_adelaide_strikers_vs__sydney_thunder_big_bash_league_cricket.jpg",Live-Adelaide Strikers vs. Sydney Thunder-Big Bash League Cricket
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
+
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_adelaide_strikers_vs__sydney_thunder_big_bash_league_cricket.jpg",Live-Adelaide Strikers vs. Sydney Thunder-Big Bash League Cricket
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5014:6784567890abcfebcd23aa27e4ac2813
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
+
+#EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_jharkhand_vanguard_vs__malwa_royals_indian_softball_cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-Jharkhand Vanguard vs. Malwa Royals-Indian Softball Cricket
+https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1798062266~acl=/*~id=38896371359449231131333604877128~hmac=03f058460ff4d2fce7ef1d140f4911b6275b303967e2075b5f9c35e41c7433a0
 
