@@ -1,10 +1,30 @@
 #EXTM3U
-#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_sydney_sixers_vs__brisbane_heat_big_bash_league_cricket.jpg",Live-Sydney Sixers vs. Brisbane Heat-Big Bash League Cricket
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/newcastle_united_v_liverpool_premier_league__match_highlights.jpg",Newcastle United v Liverpool-Premier League: Match Highlights
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
+#KODIPROP:inputstream.adaptive.license_key=f718ac1c70414b7ead6ebffa05fa0000:7b3a3cb3eda946de88aa44bbaaa179bb
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
-https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1798329660~acl=%2f*~id=b64ccfe57e7015f93e632058e7c83b06~data=hdntl~hmac=ee8b291ca00c928098c468f0a2a1b092abbc0338f66f3dd73902ff253d8546e1","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
+
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_bengaluru_strikers_vs__srinagar_ke_veer_indian_street_premier.jpg",Live-Bengaluru Strikers vs. Srinagar Ke Veer-Indian Street Premier
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c57bd6cb156c47c1bf86a6c4171d0000:e75d26242c9944aeb91e055d0f29ee4b
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1798329660~acl=%2f*~id=b64ccfe57e7015f93e632058e7c83b06~data=hdntl~hmac=ee8b291ca00c928098c468f0a2a1b092abbc0338f66f3dd73902ff253d8546e1","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp2/gec-india-1540073624/4a56d383d1074f3d908a7f9b7a3321f1/index.mpd
+
+#EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_premier_league_pre_show_premier_league_pre_show.jpg",Live-Premier League Pre-Show-Premier League Pre-Show
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ae3b1efc6eee47fa90e0360b16ad0000:3c8be3ec7a4e4ab6994725420d95f971
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest.type=mpd
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169 (Android/15)
+#EXTHTTP:{"Cookie":"hdntl=exp=1798329660~acl=%2f*~id=b64ccfe57e7015f93e632058e7c83b06~data=hdntl~hmac=ee8b291ca00c928098c468f0a2a1b092abbc0338f66f3dd73902ff253d8546e1","Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
+https://livetv.hotstar.com/mp1/gec-india-1540068723/bf078703201f419b89e87fedda08b8f1/index.mpd
 
 #EXTINF:-1 group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_2nd_test__day_1__south_africa_vs__england_test_cricket.jpg",Live-2nd Test, Day 1: South Africa vs. England-Test Cricket
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -12,4 +32,7 @@ https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest.type=mpd
 https://wbd.skandha.tv/EuroSport/EuroSport.isml/.mpd
+
+#EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://raw.githubusercontent.com/Prtstream820894/Star-event-/main/images/live_first_quarterfinal__up_kings_vs__tba_indian_softball_cricket.jpg" group-title="✨✦ʟɪᴠᴇ ᴇᴠᴇɴᴛꜱ✦✨",Live-First Quarterfinal: UP Kings vs. TBA-Indian Softball Cricket
+https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
 
